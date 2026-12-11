@@ -1,0 +1,11 @@
+[
+  "--install --add-users --sample-course` from a sites folder (dev, test, sandboxes, demos):",
+  "--run \"post list --post_type=lp_course\"`.",
+  "` says what the courses hold; with `--add-users`, `--cancel-users`, `--sample-course` or `--tidy` it changes them.",
+  "` sets up webship-js with the LearnPress step pack and the WordPress pack it extends; `--run` runs the suite.",
+  "`bash cmd-learnpress-project.sh",
+  "`bash cmd-tools-learnpress-courses.sh",
+  "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://",
+  "WP-CLI is the WordPress plugin's tool: `bash cmd-tools-wordpress-cli.sh"
+]

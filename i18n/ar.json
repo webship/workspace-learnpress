@@ -1,0 +1,12 @@
+{
+  "--install --add-users --sample-course` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-course` من مجلد مواقع (dev, test, sandboxes, demos):",
+  "--run \"post list --post_type=lp_course\"`.": "--run \"post list --post_type=lp_course\"`.",
+  "` says what the courses hold; with `--add-users`, `--cancel-users`, `--sample-course` or `--tidy` it changes them.": "` يخبر بما تحتويه الدورات؛ ومع `--add-users` أو `--cancel-users` أو `--sample-course` أو `--tidy` يغيّرها.",
+  "` sets up webship-js with the LearnPress step pack and the WordPress pack it extends; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات LearnPress وحزمة WordPress التي توسّعها؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-learnpress-project.sh": "`bash cmd-learnpress-project.sh",
+  "`bash cmd-tools-learnpress-courses.sh": "`bash cmd-tools-learnpress-courses.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "in a container like every other project: on DDEV by default, at https://": "في حاوية مثل أي مشروع آخر: على DDEV افتراضيًا، على https://",
+  "WP-CLI is the WordPress plugin's tool: `bash cmd-tools-wordpress-cli.sh": "WP-CLI هي أداة إضافة WordPress: `bash cmd-tools-wordpress-cli.sh",
+  "LearnPress": "LearnPress"
+}
