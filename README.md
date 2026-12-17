@@ -1,5 +1,9 @@
 # @webship.co/workspace-learnpress
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-learnpress) · [GitHub](https://github.com/webship/workspace-learnpress) · [Issues](https://github.com/webship/workspace-learnpress/issues) · [Releases](https://github.com/webship/workspace-learnpress/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/learnpress) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 LearnPress for the [Webship Workspace](https://github.com/webship/workspace) dashboard, on top of its
 WordPress plugin ([`@webship.co/workspace-wordpress`](https://github.com/webship/workspace-wordpress)):
 a builder that makes a real site of courses in a container — WordPress with the free LearnPress plugin, its
@@ -17,7 +21,7 @@ test users of the courses.
 It is made from the reference platform plugin, `@webship.co/workspace-wordpress`, and builds on it: the site is
 made by that plugin's builder, and WP-CLI is that plugin's tool (`cmd-tools-wordpress-cli.sh`).
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -26,6 +30,8 @@ bash core/scripts/plugins.sh --activate learnpress --with-needs                 
 bash core/scripts/plugins.sh --install learnpress                                       # the builder, the tool, functions, args, AI items
 bash core/scripts/plugins.sh --configure learnpress                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require learnpress --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays. The WordPress plugin
@@ -321,3 +327,16 @@ After changing a text a person reads, run `WORKSPACE_APP=<core>/core/workspace-a
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of LearnPress (the build makes them with its own tools).
+
+| User | Role in LearnPress | What they can do |
+| --- | --- | --- |
+| `administrator` | administrator | The site, every course and LMS setting |
+| `instructor` | lp_teacher | Creates and manages own courses, lessons, quizzes |
+| `student` | subscriber (enrolled) | Takes enrolled courses |
+| `student2` | subscriber (not enrolled) | Enrols in a course |
+
+Roles as LearnPress documents them: https://learnpresslms.com/blog/learnpress-user-roles/
